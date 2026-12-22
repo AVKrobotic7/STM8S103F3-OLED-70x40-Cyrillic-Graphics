@@ -1,5 +1,6 @@
 # STM8S103F3-OLED-70x40-Cyrillic-Graphics
 
+# Mundus digitalis infinito maior est
 
 ## 🎯 Project Goal
 
